@@ -1,0 +1,15 @@
+{
+  "name": "zh-cn-assistant",
+  "displayName": "简体中文全局助手",
+  "version": "1.0.0",
+  "author": "118dz",
+  "homepage": "https://github.com/118dz/antigravity-zh-cn-assistant",
+  "repository": "https://github.com/118dz/antigravity-zh-cn-assistant",
+  "description": "全局启用简体中文交互：让 AI 在桌面端与 IDE 中默认使用简体中文进行回复、制定计划、任务跟踪及编写说明文档。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "帮我规划一个新项目的目录结构和技术方案",
+    "打开内置浏览器帮我执行网页操作任务",
+    "检查当前项目代码并用中文总结核心逻辑"
+  ]
+}
